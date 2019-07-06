@@ -15,7 +15,7 @@ Starting development server at http://127.0.0.1:8000/
 既运行成功
 + 使用chrome浏览器，访问http://127.0.0.1:8000/moment
 
-## 在线游戏
+# 在线游戏
 部署
 + uwsgi 7.4.0
 + nginx 1.14.0 (Ubuntu)
@@ -25,6 +25,8 @@ Starting development server at http://127.0.0.1:8000/
 编辑故事请至story文件夹
 + 1为chapter 1 file
 + preload 可以把需要preload(一般指chapter 1 和元素图片)的图片url放在内部，会自动识别/static/*/png or jpg 
+##基础设置
++ 邀请码： 默认为wsfw, 更改可在view.py中，善用搜索
 ## tag语句介绍
 ### 基础模式
 #### 图片
